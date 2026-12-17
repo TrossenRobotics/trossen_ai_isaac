@@ -93,7 +93,7 @@ ROBOTS = {
         "usd_path": "./assets/robots/wxpro/wxpro.usd",
         # left_carriage_joint (DOF order: right_carriage_joint, left_carriage_joint); the right finger mimics it
         "gripper_dof_index": 7,
-        "ee_offset": np.array([0.218, 0.0, 0.0]),
+        "ee_offset": np.array([0.212, 0.0, 0.0]),
     },
 }
 DEFAULT_ROBOT = "wxpro"
