@@ -187,7 +187,7 @@ def Xform "wxcore"
                                 {
                                     quatf xformOp:orient = (1, 0, 0, 0)
                                     float3 xformOp:scale = (1, 1, 1)
-                                    double3 xformOp:translate = (-0.009, 0, -0.048)
+                                    double3 xformOp:translate = (-0.004, 0, -0.048)
                                     uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
 
                                     def Mesh "link_6" (
@@ -214,9 +214,9 @@ def Xform "wxcore"
 
                                     def Xform "carriage_right"
                                     {
-                                        quatf xformOp:orient = (0.70710677, 0, 0, 0.70710677)
+                                        quatf xformOp:orient = (1, 0, 0, 0)
                                         float3 xformOp:scale = (1, 1, 1)
-                                        double3 xformOp:translate = (0.1265, -0.0225, 0)
+                                        double3 xformOp:translate = (0.122, -0.02475, 0)
                                         uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
 
                                         def Mesh "carriage_right" (
@@ -243,7 +243,7 @@ def Xform "wxcore"
 
                                         def Xform "gripper_right"
                                         {
-                                            quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                                            quatf xformOp:orient = (1, 0, 0, 0)
                                             float3 xformOp:scale = (1, 1, 1)
                                             double3 xformOp:translate = (0, 0, 0)
                                             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
@@ -274,9 +274,9 @@ def Xform "wxcore"
 
                                     def Xform "carriage_left"
                                     {
-                                        quatf xformOp:orient = (6.123234e-17, 0.70710677, -0.70710677, -6.7817633e-19)
+                                        quatf xformOp:orient = (1, 0, 0, 0)
                                         float3 xformOp:scale = (1, 1, 1)
-                                        double3 xformOp:translate = (0.1265, 0.0225, 0)
+                                        double3 xformOp:translate = (0.122, 0.02475, 0)
                                         uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
 
                                         def Mesh "carriage_left" (
@@ -303,7 +303,7 @@ def Xform "wxcore"
 
                                         def Xform "gripper_left"
                                         {
-                                            quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                                            quatf xformOp:orient = (1, 0, 0, 0)
                                             float3 xformOp:scale = (1, 1, 1)
                                             double3 xformOp:translate = (0, 0, 0)
                                             uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
@@ -336,7 +336,7 @@ def Xform "wxcore"
                                     {
                                         quatf xformOp:orient = (1, 0, 0, 0)
                                         float3 xformOp:scale = (1, 1, 1)
-                                        double3 xformOp:translate = (0.218, 0, 0)
+                                        double3 xformOp:translate = (0.212, 0, 0)
                                         uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
                                     }
 
@@ -344,7 +344,7 @@ def Xform "wxcore"
                                     {
                                         quatf xformOp:orient = (1, 0, 0, 0)
                                         float3 xformOp:scale = (1, 1, 1)
-                                        double3 xformOp:translate = (0.102, 0, 0)
+                                        double3 xformOp:translate = (0.097, 0, 0)
                                         uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
 
                                         def Mesh "camera_mount" (
@@ -374,7 +374,7 @@ def Xform "wxcore"
                                     {
                                         quatf xformOp:orient = (0.97629607, 0, 0.21643934, 0)
                                         float3 xformOp:scale = (1, 1, 1)
-                                        double3 xformOp:translate = (0.091112, 0, 0.057797)
+                                        double3 xformOp:translate = (0.086112, 0, 0.057797)
                                         uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
 
                                         def Xform "wrist_camera_center"
